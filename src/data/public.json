@@ -1,13 +1,21 @@
 {
   "schema": 1,
   "snake": {
-    "dark": "./src/assets/generated/snake-dark.f01f33102317.svg",
-    "light": "./src/assets/generated/snake-light.f5a9e504cebc.svg"
+    "dark": "./src/assets/generated/snake-dark.c82e47554e10.svg",
+    "light": "./src/assets/generated/snake-light.cb29d8d00190.svg"
   },
   "sources": {
     "activity": {
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "items": [
+        {
+          "kind": "pr",
+          "number": 588090,
+          "repository": "NixOS/nixpkgs",
+          "title": "iproute2: add Cosipa to maintainers",
+          "updated_at": "2026-12-06T06:38:46Z",
+          "url": "https://github.com/NixOS/nixpkgs/pull/588090"
+        },
         {
           "kind": "pr",
           "number": 585745,
@@ -15,14 +23,6 @@
           "title": "fido2-manage: 0-unstable-2025-06-06 -> 0.2.3",
           "updated_at": "2026-11-29T10:46:36Z",
           "url": "https://github.com/NixOS/nixpkgs/pull/585745"
-        },
-        {
-          "kind": "pr",
-          "number": 588090,
-          "repository": "NixOS/nixpkgs",
-          "title": "iproute2: add Cosipa to maintainers",
-          "updated_at": "2026-11-14T13:01:32Z",
-          "url": "https://github.com/NixOS/nixpkgs/pull/588090"
         },
         {
           "kind": "issue",
@@ -409,7 +409,7 @@
       "source_calendar_total": 1103
     },
     "contributions": {
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "public_commits": 100,
       "public_issues": 1,
       "public_prs": 5,
@@ -418,7 +418,7 @@
       "year": 2026
     },
     "merged": {
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "items": [
         {
           "kind": "pr",
@@ -439,7 +439,7 @@
       ]
     },
     "posts": {
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "items": [
         {
           "excerpt": "This is a well-known (very old) Docker security risk, that everybody knows exists, yet sometimes we underestimate the impact of it.",
