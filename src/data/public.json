@@ -38,7 +38,7 @@
       "as_of": "2026-12-08",
       "calendar_end": "2026-12-08",
       "calendar_start": "2025-12-09",
-      "calendar_total": 1113,
+      "calendar_total": 1114,
       "days": {
         "2025-12-09": 2,
         "2025-12-10": 0,
@@ -404,13 +404,13 @@
         "2026-12-05": 0,
         "2026-12-06": 0,
         "2026-12-07": 29,
-        "2026-12-08": 8
+        "2026-12-08": 9
       },
-      "source_calendar_total": 1132
+      "source_calendar_total": 1133
     },
     "contributions": {
       "as_of": "2026-12-08",
-      "public_commits": 115,
+      "public_commits": 116,
       "public_issues": 1,
       "public_prs": 5,
       "public_reviews": 1,
@@ -441,6 +441,12 @@
     "posts": {
       "as_of": "2026-12-08",
       "items": [
+        {
+          "excerpt": "The most popular source control software is of course Git.",
+          "published": "2026-12-08T00:00:00+00:00",
+          "title": "Setup Gitolite and Store your Projects at Home",
+          "url": "https://cosipa.dev/posts/setup-gitolite-store-projects-at-home/"
+        },
         {
           "excerpt": "This is a well-known (very old) Docker security risk, that everybody knows exists, yet sometimes we underestimate the impact of it.",
           "published": "2026-10-18T00:00:00+00:00",

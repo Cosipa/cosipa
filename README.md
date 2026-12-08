@@ -60,6 +60,16 @@
 <!-- profile:posts47:start -->
 <table>
 <tr>
+<td width="20%" valign="top">December 8, 2026</td>
+<td valign="top">
+
+**[Setup Gitolite and Store your Projects at Home](https://cosipa.dev/posts/setup-gitolite-store-projects-at-home/)**
+
+> The most popular source control software is of course Git.
+
+</td>
+</tr>
+<tr>
 <td width="20%" valign="top">October 18, 2026</td>
 <td valign="top">
 
@@ -79,17 +89,6 @@
 > A pull-through Docker registry is basically just a cached proxy to DockerHub, instead
 > of having your servers pulling images from DockerHub directly, they could pull them
 > from your own registry.
-
-</td>
-</tr>
-<tr>
-<td width="20%" valign="top">July 25, 2026</td>
-<td valign="top">
-
-**[How to speed up Linux disk encryption](https://cosipa.dev/posts/full-disk-encryption-tweaks/)**
-
-> What is dm-crypt: Device-Mapper’s crypt provides transparent encryption of block
-> devices using the kernel crypto API.
 
 </td>
 </tr>
@@ -133,22 +132,22 @@
 ### Public contribution stats
 
 <!-- profile:stats:start -->
-<a href="./src/assets/generated/stats-dark.c511464a3cc6.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/stats-dark.c511464a3cc6.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-dark.753f6bf82f2f.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/stats-dark.753f6bf82f2f.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
-<a href="./src/assets/generated/stats-light.3ea60c506fd4.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/stats-light.3ea60c506fd4.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-light.a59e26c9dc05.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/stats-light.a59e26c9dc05.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
 <!-- profile:stats:end -->
 
 ### This year's weekly line graph
 
 <!-- profile:timeline:start -->
-<a href="./src/assets/generated/timeline-dark.02a46dbb1f8c.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/timeline-dark.02a46dbb1f8c.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
+<a href="./src/assets/generated/timeline-dark.eb0534732165.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/timeline-dark.eb0534732165.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
 </a>
-<a href="./src/assets/generated/timeline-light.deebb8a03a0f.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/timeline-light.deebb8a03a0f.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
+<a href="./src/assets/generated/timeline-light.cc0daecfdf5e.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/timeline-light.cc0daecfdf5e.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
 </a>
 <!-- profile:timeline:end -->
 
