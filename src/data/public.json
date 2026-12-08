@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "snake": {
-    "dark": "./src/assets/generated/snake-dark.e65bc72278ba.svg",
-    "light": "./src/assets/generated/snake-light.bee1c0f30643.svg"
+    "dark": "./src/assets/generated/snake-dark.2454b5c7b9ed.svg",
+    "light": "./src/assets/generated/snake-light.ae948f93b1c4.svg"
   },
   "sources": {
     "activity": {
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "items": [
         {
           "kind": "pr",
@@ -35,12 +35,11 @@
       ]
     },
     "calendar": {
-      "as_of": "2026-12-07",
-      "calendar_end": "2026-12-07",
-      "calendar_start": "2025-12-08",
-      "calendar_total": 1084,
+      "as_of": "2026-12-08",
+      "calendar_end": "2026-12-08",
+      "calendar_start": "2025-12-09",
+      "calendar_total": 1113,
       "days": {
-        "2025-12-08": 6,
         "2025-12-09": 2,
         "2025-12-10": 0,
         "2025-12-11": 30,
@@ -404,21 +403,22 @@
         "2026-12-04": 13,
         "2026-12-05": 0,
         "2026-12-06": 0,
-        "2026-12-07": 2
+        "2026-12-07": 29,
+        "2026-12-08": 8
       },
-      "source_calendar_total": 1097
+      "source_calendar_total": 1132
     },
     "contributions": {
-      "as_of": "2026-12-07",
-      "public_commits": 100,
+      "as_of": "2026-12-08",
+      "public_commits": 115,
       "public_issues": 1,
       "public_prs": 5,
       "public_reviews": 1,
-      "published_private": 889,
+      "published_private": 908,
       "year": 2026
     },
     "merged": {
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "items": [
         {
           "kind": "pr",
@@ -439,7 +439,7 @@
       ]
     },
     "posts": {
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "items": [
         {
           "excerpt": "This is a well-known (very old) Docker security risk, that everybody knows exists, yet sometimes we underestimate the impact of it.",
