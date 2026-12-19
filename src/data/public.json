@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "snake": {
-    "dark": "./src/assets/generated/snake-dark.1533c86f5c7e.svg",
-    "light": "./src/assets/generated/snake-light.b809f96923f7.svg"
+    "dark": "./src/assets/generated/snake-dark.608f2bb7f0e6.svg",
+    "light": "./src/assets/generated/snake-light.2dc92eac9bf4.svg"
   },
   "sources": {
     "activity": {
@@ -10,19 +10,19 @@
       "items": [
         {
           "kind": "pr",
+          "number": 585745,
+          "repository": "NixOS/nixpkgs",
+          "title": "fido2-manage: 0-unstable-2025-06-06 -> 0.2.3",
+          "updated_at": "2026-12-19T14:55:05Z",
+          "url": "https://github.com/NixOS/nixpkgs/pull/585745"
+        },
+        {
+          "kind": "pr",
           "number": 588090,
           "repository": "NixOS/nixpkgs",
           "title": "iproute2: add Cosipa to maintainers",
           "updated_at": "2026-12-06T06:38:46Z",
           "url": "https://github.com/NixOS/nixpkgs/pull/588090"
-        },
-        {
-          "kind": "pr",
-          "number": 585745,
-          "repository": "NixOS/nixpkgs",
-          "title": "fido2-manage: 0-unstable-2025-06-06 -> 0.2.3",
-          "updated_at": "2026-11-29T10:46:36Z",
-          "url": "https://github.com/NixOS/nixpkgs/pull/585745"
         },
         {
           "kind": "issue",
@@ -38,7 +38,7 @@
       "as_of": "2026-12-19",
       "calendar_end": "2026-12-19",
       "calendar_start": "2025-12-20",
-      "calendar_total": 1098,
+      "calendar_total": 1107,
       "days": {
         "2025-12-20": 1,
         "2025-12-21": 0,
@@ -404,9 +404,9 @@
         "2026-12-16": 4,
         "2026-12-17": 1,
         "2026-12-18": 0,
-        "2026-12-19": 0
+        "2026-12-19": 9
       },
-      "source_calendar_total": 1120
+      "source_calendar_total": 1129
     },
     "contributions": {
       "as_of": "2026-12-19",
@@ -414,7 +414,7 @@
       "public_issues": 1,
       "public_prs": 5,
       "public_reviews": 1,
-      "published_private": 934,
+      "published_private": 943,
       "year": 2026
     },
     "merged": {

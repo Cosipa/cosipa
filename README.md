@@ -104,8 +104,8 @@
 <!-- profile:activity:start -->
 | Status | Repository | Title |
 | :---: | :-- | :-- |
-| <a href="https://github.com/NixOS/nixpkgs/pull/588090"><img src="./src/assets/generated/status-pr-open.05cacbdfd7d3.svg" alt="PR open" align="top"></a> | `NixOS/nixpkgs` | [iproute2: add Cosipa to maintainers](https://github.com/NixOS/nixpkgs/pull/588090) · #588090 |
 | <a href="https://github.com/NixOS/nixpkgs/pull/585745"><img src="./src/assets/generated/status-pr-open.05cacbdfd7d3.svg" alt="PR open" align="top"></a> | `NixOS/nixpkgs` | [fido2-manage: 0-unstable-2025-06-06 \-&gt; 0.2.3](https://github.com/NixOS/nixpkgs/pull/585745) · #585745 |
+| <a href="https://github.com/NixOS/nixpkgs/pull/588090"><img src="./src/assets/generated/status-pr-open.05cacbdfd7d3.svg" alt="PR open" align="top"></a> | `NixOS/nixpkgs` | [iproute2: add Cosipa to maintainers](https://github.com/NixOS/nixpkgs/pull/588090) · #588090 |
 | <a href="https://github.com/maxdorninger/MediaManager/issues/574"><img src="./src/assets/generated/status-issue-open.de17ea530027.svg" alt="Issue open" align="top"></a> | `maxdorninger/MediaManager` | [\[BUG\] Prowlarr magnet redirect is discarded before Transmission grab](https://github.com/maxdorninger/MediaManager/issues/574) · #574 |
 <!-- profile:activity:end -->
 
@@ -121,33 +121,33 @@
 ## GitHub activity
 
 <!-- profile:snake:start -->
-<a href="./src/assets/generated/snake-dark.1533c86f5c7e.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/snake-dark.1533c86f5c7e.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
+<a href="./src/assets/generated/snake-dark.608f2bb7f0e6.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/snake-dark.608f2bb7f0e6.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
 </a>
-<a href="./src/assets/generated/snake-light.b809f96923f7.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/snake-light.b809f96923f7.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
+<a href="./src/assets/generated/snake-light.2dc92eac9bf4.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/snake-light.2dc92eac9bf4.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
 </a>
 <!-- profile:snake:end -->
 
 ### Public contribution stats
 
 <!-- profile:stats:start -->
-<a href="./src/assets/generated/stats-dark.c76d4ff50d26.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/stats-dark.c76d4ff50d26.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-dark.b96908e7df35.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/stats-dark.b96908e7df35.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
-<a href="./src/assets/generated/stats-light.6754af85a1f6.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/stats-light.6754af85a1f6.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-light.4e69f46a24e8.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/stats-light.4e69f46a24e8.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
 <!-- profile:stats:end -->
 
 ### This year's weekly line graph
 
 <!-- profile:timeline:start -->
-<a href="./src/assets/generated/timeline-dark.b57dfa8d24f4.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/timeline-dark.b57dfa8d24f4.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
+<a href="./src/assets/generated/timeline-dark.9e1304aa7ea4.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/timeline-dark.9e1304aa7ea4.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
 </a>
-<a href="./src/assets/generated/timeline-light.ecf14aa317ed.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/timeline-light.ecf14aa317ed.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
+<a href="./src/assets/generated/timeline-light.769d9ed821dc.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/timeline-light.769d9ed821dc.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
 </a>
 <!-- profile:timeline:end -->
 
