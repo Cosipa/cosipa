@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "snake": {
-    "dark": "./src/assets/generated/snake-dark.394e3f76ae3f.svg",
-    "light": "./src/assets/generated/snake-light.dd61955e262e.svg"
+    "dark": "./src/assets/generated/snake-dark.9d98c3417da7.svg",
+    "light": "./src/assets/generated/snake-light.c05c62564bad.svg"
   },
   "sources": {
     "activity": {
@@ -406,7 +406,7 @@
       "public_issues": 1,
       "public_prs": 5,
       "public_reviews": 1,
-      "published_private": 943,
+      "published_private": 948,
       "year": 2026
     },
     "merged": {

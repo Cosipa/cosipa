@@ -121,22 +121,22 @@
 ## GitHub activity
 
 <!-- profile:snake:start -->
-<a href="./src/assets/generated/snake-dark.394e3f76ae3f.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/snake-dark.394e3f76ae3f.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
+<a href="./src/assets/generated/snake-dark.9d98c3417da7.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/snake-dark.9d98c3417da7.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
 </a>
-<a href="./src/assets/generated/snake-light.dd61955e262e.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/snake-light.dd61955e262e.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
+<a href="./src/assets/generated/snake-light.c05c62564bad.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/snake-light.c05c62564bad.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
 </a>
 <!-- profile:snake:end -->
 
 ### Public contribution stats
 
 <!-- profile:stats:start -->
-<a href="./src/assets/generated/stats-dark.a6490bd3eaed.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/stats-dark.a6490bd3eaed.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-dark.7e01e0ab26bf.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/stats-dark.7e01e0ab26bf.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
-<a href="./src/assets/generated/stats-light.8f2efc398a78.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/stats-light.8f2efc398a78.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-light.e38cc897707d.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/stats-light.e38cc897707d.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
 <!-- profile:stats:end -->
 
