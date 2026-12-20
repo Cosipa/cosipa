@@ -105,7 +105,6 @@
 | Status | Repository | Title |
 | :---: | :-- | :-- |
 | <a href="https://github.com/NixOS/nixpkgs/pull/585745"><img src="./src/assets/generated/status-pr-open.05cacbdfd7d3.svg" alt="PR open" align="top"></a> | `NixOS/nixpkgs` | [fido2-manage: 0-unstable-2025-06-06 \-&gt; 0.2.3](https://github.com/NixOS/nixpkgs/pull/585745) · #585745 |
-| <a href="https://github.com/NixOS/nixpkgs/pull/588090"><img src="./src/assets/generated/status-pr-open.05cacbdfd7d3.svg" alt="PR open" align="top"></a> | `NixOS/nixpkgs` | [iproute2: add Cosipa to maintainers](https://github.com/NixOS/nixpkgs/pull/588090) · #588090 |
 | <a href="https://github.com/maxdorninger/MediaManager/issues/574"><img src="./src/assets/generated/status-issue-open.de17ea530027.svg" alt="Issue open" align="top"></a> | `maxdorninger/MediaManager` | [\[BUG\] Prowlarr magnet redirect is discarded before Transmission grab](https://github.com/maxdorninger/MediaManager/issues/574) · #574 |
 <!-- profile:activity:end -->
 
@@ -114,6 +113,7 @@
 <!-- profile:merged:start -->
 | Status | Repository | Title | Merged (UTC) |
 | :---: | :-- | :-- | :-- |
+| <a href="https://github.com/NixOS/nixpkgs/pull/588090"><img src="./src/assets/generated/status-pr-merged.adbe82d6dab5.svg" alt="PR merged" align="top"></a> | `NixOS/nixpkgs` | [iproute2: add Cosipa to maintainers](https://github.com/NixOS/nixpkgs/pull/588090) · #588090 | 2026-12-20 |
 | <a href="https://github.com/token2/fido2-manage/pull/70"><img src="./src/assets/generated/status-pr-merged.adbe82d6dab5.svg" alt="PR merged" align="top"></a> | `token2/fido2-manage` | [Fix mismatched hex input in parse\_key test](https://github.com/token2/fido2-manage/pull/70) · #70 | 2026-11-23 |
 | <a href="https://github.com/NixOS/nixpkgs/pull/585770"><img src="./src/assets/generated/status-pr-merged.adbe82d6dab5.svg" alt="PR merged" align="top"></a> | `NixOS/nixpkgs` | [zap: install desktop icons](https://github.com/NixOS/nixpkgs/pull/585770) · #585770 | 2026-11-14 |
 <!-- profile:merged:end -->
@@ -121,22 +121,22 @@
 ## GitHub activity
 
 <!-- profile:snake:start -->
-<a href="./src/assets/generated/snake-dark.608f2bb7f0e6.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/snake-dark.608f2bb7f0e6.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
+<a href="./src/assets/generated/snake-dark.394e3f76ae3f.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/snake-dark.394e3f76ae3f.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
 </a>
-<a href="./src/assets/generated/snake-light.2dc92eac9bf4.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/snake-light.2dc92eac9bf4.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
+<a href="./src/assets/generated/snake-light.dd61955e262e.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/snake-light.dd61955e262e.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
 </a>
 <!-- profile:snake:end -->
 
 ### Public contribution stats
 
 <!-- profile:stats:start -->
-<a href="./src/assets/generated/stats-dark.b96908e7df35.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/stats-dark.b96908e7df35.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-dark.a6490bd3eaed.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/stats-dark.a6490bd3eaed.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
-<a href="./src/assets/generated/stats-light.4e69f46a24e8.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/stats-light.4e69f46a24e8.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-light.8f2efc398a78.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/stats-light.8f2efc398a78.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
 <!-- profile:stats:end -->
 
@@ -155,10 +155,10 @@
 
 <!-- profile:quote:start -->
 <a href="./src/data/quotes.txt#gh-dark-mode-only">
-  <img src="./src/assets/generated/quote-dark.42a2fdd90bdc.svg" alt="Quote card from quotes.txt">
+  <img src="./src/assets/generated/quote-dark.ec594354e5c9.svg" alt="Quote card from quotes.txt">
 </a>
 <a href="./src/data/quotes.txt#gh-light-mode-only">
-  <img src="./src/assets/generated/quote-light.a161303de881.svg" alt="Quote card from quotes.txt">
+  <img src="./src/assets/generated/quote-light.849662d63d67.svg" alt="Quote card from quotes.txt">
 </a>
 <!-- profile:quote:end -->
 

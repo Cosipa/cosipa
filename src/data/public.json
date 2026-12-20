@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "snake": {
-    "dark": "./src/assets/generated/snake-dark.608f2bb7f0e6.svg",
-    "light": "./src/assets/generated/snake-light.2dc92eac9bf4.svg"
+    "dark": "./src/assets/generated/snake-dark.394e3f76ae3f.svg",
+    "light": "./src/assets/generated/snake-light.dd61955e262e.svg"
   },
   "sources": {
     "activity": {
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "items": [
         {
           "kind": "pr",
@@ -15,14 +15,6 @@
           "title": "fido2-manage: 0-unstable-2025-06-06 -> 0.2.3",
           "updated_at": "2026-12-19T14:55:05Z",
           "url": "https://github.com/NixOS/nixpkgs/pull/585745"
-        },
-        {
-          "kind": "pr",
-          "number": 588090,
-          "repository": "NixOS/nixpkgs",
-          "title": "iproute2: add Cosipa to maintainers",
-          "updated_at": "2026-12-06T06:38:46Z",
-          "url": "https://github.com/NixOS/nixpkgs/pull/588090"
         },
         {
           "kind": "issue",
@@ -409,8 +401,8 @@
       "source_calendar_total": 1129
     },
     "contributions": {
-      "as_of": "2026-12-19",
-      "public_commits": 128,
+      "as_of": "2026-12-20",
+      "public_commits": 130,
       "public_issues": 1,
       "public_prs": 5,
       "public_reviews": 1,
@@ -418,8 +410,16 @@
       "year": 2026
     },
     "merged": {
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "items": [
+        {
+          "kind": "pr",
+          "merged_at": "2026-12-20T01:36:18+00:00",
+          "number": 588090,
+          "repository": "NixOS/nixpkgs",
+          "title": "iproute2: add Cosipa to maintainers",
+          "url": "https://github.com/NixOS/nixpkgs/pull/588090"
+        },
         {
           "kind": "pr",
           "merged_at": "2026-11-23T16:04:05+00:00",
@@ -439,7 +439,7 @@
       ]
     },
     "posts": {
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "items": [
         {
           "excerpt": "The most popular source control software is of course Git.",
