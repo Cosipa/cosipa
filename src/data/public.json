@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "snake": {
-    "dark": "./src/assets/generated/snake-dark.9d98c3417da7.svg",
-    "light": "./src/assets/generated/snake-light.c05c62564bad.svg"
+    "dark": "./src/assets/generated/snake-dark.e8bc48a468fa.svg",
+    "light": "./src/assets/generated/snake-light.30e204a5c864.svg"
   },
   "sources": {
     "activity": {
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "items": [
         {
           "kind": "pr",
@@ -27,13 +27,11 @@
       ]
     },
     "calendar": {
-      "as_of": "2026-12-19",
-      "calendar_end": "2026-12-19",
-      "calendar_start": "2025-12-20",
-      "calendar_total": 1107,
+      "as_of": "2026-12-21",
+      "calendar_end": "2026-12-21",
+      "calendar_start": "2025-12-22",
+      "calendar_total": 1120,
       "days": {
-        "2025-12-20": 1,
-        "2025-12-21": 0,
         "2025-12-22": 8,
         "2025-12-23": 1,
         "2025-12-24": 0,
@@ -155,7 +153,7 @@
         "2026-04-19": 0,
         "2026-04-20": 1,
         "2026-04-21": 0,
-        "2026-04-22": 1,
+        "2026-04-22": 2,
         "2026-04-23": 0,
         "2026-04-24": 0,
         "2026-04-25": 0,
@@ -356,11 +354,11 @@
         "2026-11-06": 0,
         "2026-11-07": 23,
         "2026-11-08": 3,
-        "2026-11-09": 6,
+        "2026-11-09": 7,
         "2026-11-10": 2,
         "2026-11-11": 50,
         "2026-11-12": 0,
-        "2026-11-13": 5,
+        "2026-11-13": 6,
         "2026-11-14": 1,
         "2026-11-15": 0,
         "2026-11-16": 0,
@@ -396,21 +394,23 @@
         "2026-12-16": 4,
         "2026-12-17": 1,
         "2026-12-18": 0,
-        "2026-12-19": 9
+        "2026-12-19": 9,
+        "2026-12-20": 8,
+        "2026-12-21": 3
       },
-      "source_calendar_total": 1129
+      "source_calendar_total": 1120
     },
     "contributions": {
-      "as_of": "2026-12-20",
-      "public_commits": 130,
+      "as_of": "2026-12-21",
+      "public_commits": 131,
       "public_issues": 1,
       "public_prs": 5,
       "public_reviews": 1,
-      "published_private": 948,
+      "published_private": 954,
       "year": 2026
     },
     "merged": {
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "items": [
         {
           "kind": "pr",
@@ -439,7 +439,7 @@
       ]
     },
     "posts": {
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "items": [
         {
           "excerpt": "The most popular source control software is of course Git.",
