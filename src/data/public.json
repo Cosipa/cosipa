@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "snake": {
-    "dark": "./src/assets/generated/snake-dark.e8bc48a468fa.svg",
-    "light": "./src/assets/generated/snake-light.30e204a5c864.svg"
+    "dark": "./src/assets/generated/snake-dark.f8c6dfdfb84e.svg",
+    "light": "./src/assets/generated/snake-light.3d9e83b991de.svg"
   },
   "sources": {
     "activity": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "items": [
         {
           "kind": "pr",
@@ -27,12 +27,11 @@
       ]
     },
     "calendar": {
-      "as_of": "2026-12-21",
-      "calendar_end": "2026-12-21",
-      "calendar_start": "2025-12-22",
-      "calendar_total": 1120,
+      "as_of": "2026-12-22",
+      "calendar_end": "2026-12-22",
+      "calendar_start": "2025-12-23",
+      "calendar_total": 1112,
       "days": {
-        "2025-12-22": 8,
         "2025-12-23": 1,
         "2025-12-24": 0,
         "2025-12-25": 0,
@@ -396,12 +395,13 @@
         "2026-12-18": 0,
         "2026-12-19": 9,
         "2026-12-20": 8,
-        "2026-12-21": 3
+        "2026-12-21": 3,
+        "2026-12-22": 0
       },
       "source_calendar_total": 1120
     },
     "contributions": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "public_commits": 131,
       "public_issues": 1,
       "public_prs": 5,
@@ -410,7 +410,7 @@
       "year": 2026
     },
     "merged": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "items": [
         {
           "kind": "pr",
@@ -439,7 +439,7 @@
       ]
     },
     "posts": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "items": [
         {
           "excerpt": "The most popular source control software is of course Git.",
