@@ -121,33 +121,33 @@
 ## GitHub activity
 
 <!-- profile:snake:start -->
-<a href="./src/assets/generated/snake-dark.f5c72233ce47.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/snake-dark.f5c72233ce47.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
+<a href="./src/assets/generated/snake-dark.782baf2696cb.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/snake-dark.782baf2696cb.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
 </a>
-<a href="./src/assets/generated/snake-light.a96990b9c1c6.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/snake-light.a96990b9c1c6.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
+<a href="./src/assets/generated/snake-light.154e0f98005a.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/snake-light.154e0f98005a.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
 </a>
 <!-- profile:snake:end -->
 
 ### Public contribution stats
 
 <!-- profile:stats:start -->
-<a href="./src/assets/generated/stats-dark.e0700fcc5a17.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/stats-dark.e0700fcc5a17.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-dark.3cd42614f80d.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/stats-dark.3cd42614f80d.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
-<a href="./src/assets/generated/stats-light.41362f8e5014.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/stats-light.41362f8e5014.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-light.7fef22bce659.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/stats-light.7fef22bce659.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
 <!-- profile:stats:end -->
 
 ### This year's weekly line graph
 
 <!-- profile:timeline:start -->
-<a href="./src/assets/generated/timeline-dark.c1ffe930bd73.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/timeline-dark.c1ffe930bd73.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
+<a href="./src/assets/generated/timeline-dark.9e6111060fdd.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/timeline-dark.9e6111060fdd.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
 </a>
-<a href="./src/assets/generated/timeline-light.44da76ed148b.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/timeline-light.44da76ed148b.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
+<a href="./src/assets/generated/timeline-light.135b8a551f23.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/timeline-light.135b8a551f23.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
 </a>
 <!-- profile:timeline:end -->
 
@@ -155,10 +155,10 @@
 
 <!-- profile:quote:start -->
 <a href="./src/data/quotes.txt#gh-dark-mode-only">
-  <img src="./src/assets/generated/quote-dark.4922ed0c43bb.svg" alt="Quote card from quotes.txt">
+  <img src="./src/assets/generated/quote-dark.42a2fdd90bdc.svg" alt="Quote card from quotes.txt">
 </a>
 <a href="./src/data/quotes.txt#gh-light-mode-only">
-  <img src="./src/assets/generated/quote-light.1cc20cdd8f47.svg" alt="Quote card from quotes.txt">
+  <img src="./src/assets/generated/quote-light.a161303de881.svg" alt="Quote card from quotes.txt">
 </a>
 <!-- profile:quote:end -->
 
