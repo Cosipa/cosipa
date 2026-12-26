@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="208" viewBox="0 0 846 208" role="img" aria-labelledby="title desc">
+  <title id="title">Cosipa&#x27;s 365-day contribution timeline</title>
+  <desc id="desc">Cosipa&#x27;s 365-day contribution timeline</desc>
+  <rect width="846" height="208" rx="5" fill="#0d1117"/>
+  <g font-family="Verdana,DejaVu Sans,sans-serif">
+<defs>
+  <linearGradient id="line">
+    <stop stop-color="#58a6ff"/>
+    <stop offset="1" stop-color="#3fb950"/>
+  </linearGradient>
+  <linearGradient id="area" x2="0" y2="1">
+    <stop stop-color="#58a6ff" stop-opacity=".35"/>
+    <stop offset="1" stop-color="#3fb950" stop-opacity=".02"/>
+  </linearGradient>
+</defs>
+<rect x=".5" y=".5" width="845" height="207" rx="5" fill="none" stroke="#30363d"/>
+<text x="24" y="31" fill="#c9d1d9" font-size="20" text-anchor="start" font-weight="bold">Cosipa</text>
+<text x="822" y="31" fill="#3fb950" font-size="19" text-anchor="end" font-weight="bold">1,143 contributions</text>
+<text x="24" y="54" fill="#8b949e" font-size="11" text-anchor="start" font-weight="normal">365 days: 2025-12-27 – 2026-12-26</text>
+
+<path d="M24 76H822" stroke="#30363d" stroke-dasharray="3 6"/>
+<path d="M24 106H822" stroke="#30363d" stroke-dasharray="3 6"/>
+<path d="M24 136H822" stroke="#30363d" stroke-dasharray="3 6"/>
+<path d="M24 166H822" stroke="#30363d" stroke-dasharray="3 6"/>
+
+<polygon points="24,166 24.0,161.1 39.3,162.0 54.7,126.4 70.0,157.1 85.4,136.3 100.7,151.2 116.1,141.3 131.4,152.2 146.8,146.2 162.1,150.2 177.5,133.4 192.8,101.7 208.2,161.1 223.5,146.2 238.8,103.7 254.2,135.3 269.5,163.0 284.9,122.5 300.2,106.7 315.6,107.6 330.9,156.1 346.3,157.1 361.6,164.0 377.0,151.2 392.3,141.3 407.7,138.3 423.0,155.1 438.3,151.2 453.7,166.0 469.0,159.1 484.4,166.0 499.7,136.3 515.1,161.1 530.4,151.2 545.8,152.2 561.1,157.1 576.5,166.0 591.8,142.3 607.2,154.1 622.5,136.3 637.8,155.1 653.2,153.1 668.5,161.1 683.9,160.1 699.2,150.2 714.6,76.0 729.9,149.2 745.3,154.1 760.6,150.2 776.0,114.6 791.3,141.3 806.7,116.5 822.0,159.1 822,166" fill="url(#area)"/>
+<polyline points="24.0,161.1 39.3,162.0 54.7,126.4 70.0,157.1 85.4,136.3 100.7,151.2 116.1,141.3 131.4,152.2 146.8,146.2 162.1,150.2 177.5,133.4 192.8,101.7 208.2,161.1 223.5,146.2 238.8,103.7 254.2,135.3 269.5,163.0 284.9,122.5 300.2,106.7 315.6,107.6 330.9,156.1 346.3,157.1 361.6,164.0 377.0,151.2 392.3,141.3 407.7,138.3 423.0,155.1 438.3,151.2 453.7,166.0 469.0,159.1 484.4,166.0 499.7,136.3 515.1,161.1 530.4,151.2 545.8,152.2 561.1,157.1 576.5,166.0 591.8,142.3 607.2,154.1 622.5,136.3 637.8,155.1 653.2,153.1 668.5,161.1 683.9,160.1 699.2,150.2 714.6,76.0 729.9,149.2 745.3,154.1 760.6,150.2 776.0,114.6 791.3,141.3 806.7,116.5 822.0,159.1" fill="none" stroke="url(#line)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="714.6" cy="76.0" r="4" fill="#3fb950" stroke="#0d1117" stroke-width="2">
+  <title>Peak week: 91 contributions</title>
+</circle>
+<text x="24" y="193" fill="#8b949e" font-size="10" text-anchor="start" font-weight="normal">Weekly totals · includes anonymized private activity only when publicly visible</text>
+
+
+  </g>
+</svg>
