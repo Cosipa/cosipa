@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "snake": {
-    "dark": "./src/assets/generated/snake-dark.619e3820f187.svg",
-    "light": "./src/assets/generated/snake-light.27f9612296eb.svg"
+    "dark": "./src/assets/generated/snake-dark.eb00d9bc11d3.svg",
+    "light": "./src/assets/generated/snake-light.1556d42b5675.svg"
   },
   "sources": {
     "activity": {
-      "as_of": "2026-12-26",
+      "as_of": "2026-12-27",
       "items": [
         {
           "kind": "pr",
@@ -401,16 +401,16 @@
       "source_calendar_total": 1157
     },
     "contributions": {
-      "as_of": "2026-12-26",
+      "as_of": "2026-12-27",
       "public_commits": 132,
       "public_issues": 1,
       "public_prs": 5,
       "public_reviews": 1,
-      "published_private": 990,
+      "published_private": 995,
       "year": 2026
     },
     "merged": {
-      "as_of": "2026-12-26",
+      "as_of": "2026-12-27",
       "items": [
         {
           "kind": "pr",
@@ -439,7 +439,7 @@
       ]
     },
     "posts": {
-      "as_of": "2026-12-26",
+      "as_of": "2026-12-27",
       "items": [
         {
           "excerpt": "The most popular source control software is of course Git.",

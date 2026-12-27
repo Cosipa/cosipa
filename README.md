@@ -121,22 +121,22 @@
 ## GitHub activity
 
 <!-- profile:snake:start -->
-<a href="./src/assets/generated/snake-dark.619e3820f187.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/snake-dark.619e3820f187.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
+<a href="./src/assets/generated/snake-dark.eb00d9bc11d3.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/snake-dark.eb00d9bc11d3.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
 </a>
-<a href="./src/assets/generated/snake-light.27f9612296eb.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/snake-light.27f9612296eb.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
+<a href="./src/assets/generated/snake-light.1556d42b5675.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/snake-light.1556d42b5675.svg" alt="Cosipa&#x27;s contribution snake" width="1000">
 </a>
 <!-- profile:snake:end -->
 
 ### Public contribution stats
 
 <!-- profile:stats:start -->
-<a href="./src/assets/generated/stats-dark.a0d83a20f6b1.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/stats-dark.a0d83a20f6b1.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-dark.a8dfb4672eaa.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/stats-dark.a8dfb4672eaa.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
-<a href="./src/assets/generated/stats-light.e0f1e2f17bd0.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/stats-light.e0f1e2f17bd0.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-light.393ac85e6ad0.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/stats-light.393ac85e6ad0.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
 <!-- profile:stats:end -->
 
@@ -155,10 +155,10 @@
 
 <!-- profile:quote:start -->
 <a href="./src/data/quotes.txt#gh-dark-mode-only">
-  <img src="./src/assets/generated/quote-dark.ec594354e5c9.svg" alt="Quote card from quotes.txt">
+  <img src="./src/assets/generated/quote-dark.e1968c647dc7.svg" alt="Quote card from quotes.txt">
 </a>
 <a href="./src/data/quotes.txt#gh-light-mode-only">
-  <img src="./src/assets/generated/quote-light.849662d63d67.svg" alt="Quote card from quotes.txt">
+  <img src="./src/assets/generated/quote-light.ec64b796c5ff.svg" alt="Quote card from quotes.txt">
 </a>
 <!-- profile:quote:end -->
 
