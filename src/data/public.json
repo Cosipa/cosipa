@@ -30,7 +30,7 @@
       "as_of": "2026-12-30",
       "calendar_end": "2026-12-30",
       "calendar_start": "2025-12-31",
-      "calendar_total": 1158,
+      "calendar_total": 1161,
       "days": {
         "2025-12-31": 0,
         "2026-01-01": 0,
@@ -396,9 +396,9 @@
         "2026-12-27": 0,
         "2026-12-28": 7,
         "2026-12-29": 5,
-        "2026-12-30": 3
+        "2026-12-30": 6
       },
-      "source_calendar_total": 1163
+      "source_calendar_total": 1166
     },
     "contributions": {
       "as_of": "2026-12-30",
@@ -406,7 +406,7 @@
       "public_issues": 1,
       "public_prs": 5,
       "public_reviews": 1,
-      "published_private": 1010,
+      "published_private": 1013,
       "year": 2026
     },
     "merged": {

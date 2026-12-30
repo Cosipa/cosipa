@@ -132,22 +132,22 @@
 ### Public contribution stats
 
 <!-- profile:stats:start -->
-<a href="./src/assets/generated/stats-dark.44761345c6c1.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/stats-dark.44761345c6c1.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-dark.b7d12c382906.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/stats-dark.b7d12c382906.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
-<a href="./src/assets/generated/stats-light.1a885841e977.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/stats-light.1a885841e977.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
+<a href="./src/assets/generated/stats-light.d2e6258ebbf1.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/stats-light.d2e6258ebbf1.svg" alt="Cosipa&#x27;s public GitHub contribution statistics" width="467">
 </a>
 <!-- profile:stats:end -->
 
 ### This year's weekly line graph
 
 <!-- profile:timeline:start -->
-<a href="./src/assets/generated/timeline-dark.128113f64d7b.svg#gh-dark-mode-only">
-  <img src="./src/assets/generated/timeline-dark.128113f64d7b.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
+<a href="./src/assets/generated/timeline-dark.f67eff6ea32c.svg#gh-dark-mode-only">
+  <img src="./src/assets/generated/timeline-dark.f67eff6ea32c.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
 </a>
-<a href="./src/assets/generated/timeline-light.f193bf396b5b.svg#gh-light-mode-only">
-  <img src="./src/assets/generated/timeline-light.f193bf396b5b.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
+<a href="./src/assets/generated/timeline-light.75d5c0911f7b.svg#gh-light-mode-only">
+  <img src="./src/assets/generated/timeline-light.75d5c0911f7b.svg" alt="Cosipa&#x27;s 365-day contribution timeline">
 </a>
 <!-- profile:timeline:end -->
 
