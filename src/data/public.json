@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "snake": {
-    "dark": "./src/assets/generated/snake-dark.ffcabc4b01bf.svg",
-    "light": "./src/assets/generated/snake-light.505fd69ebc68.svg"
+    "dark": "./src/assets/generated/snake-dark.c7b9b52511fc.svg",
+    "light": "./src/assets/generated/snake-light.91e4c6f18d4d.svg"
   },
   "sources": {
     "activity": {
@@ -30,7 +30,7 @@
       "as_of": "2027-01-01",
       "calendar_end": "2027-01-01",
       "calendar_start": "2026-01-02",
-      "calendar_total": 1161,
+      "calendar_total": 1162,
       "days": {
         "2026-01-02": 0,
         "2026-01-03": 1,
@@ -396,16 +396,16 @@
         "2026-12-29": 5,
         "2026-12-30": 6,
         "2026-12-31": 0,
-        "2027-01-01": 0
+        "2027-01-01": 1
       },
-      "source_calendar_total": 1166
+      "source_calendar_total": 1167
     },
     "contributions": {
       "as_of": "2027-01-01",
       "public_commits": 0,
       "public_issues": 0,
       "public_prs": 0,
-      "public_reviews": 0,
+      "public_reviews": 1,
       "published_private": null,
       "year": 2027
     },
