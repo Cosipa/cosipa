@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "snake": {
-    "dark": "./src/assets/generated/snake-dark.c7f9bb5b0b02.svg",
-    "light": "./src/assets/generated/snake-light.a080c4ad07f3.svg"
+    "dark": "./src/assets/generated/snake-dark.53614fbf4fcd.svg",
+    "light": "./src/assets/generated/snake-light.b41ae229360d.svg"
   },
   "sources": {
     "activity": {
@@ -30,7 +30,7 @@
       "as_of": "2027-01-02",
       "calendar_end": "2027-01-02",
       "calendar_start": "2026-01-03",
-      "calendar_total": 1162,
+      "calendar_total": 1163,
       "days": {
         "2026-01-03": 1,
         "2026-01-04": 0,
@@ -396,9 +396,9 @@
         "2026-12-30": 6,
         "2026-12-31": 0,
         "2027-01-01": 1,
-        "2027-01-02": 0
+        "2027-01-02": 1
       },
-      "source_calendar_total": 1167
+      "source_calendar_total": 1168
     },
     "contributions": {
       "as_of": "2027-01-02",
@@ -406,7 +406,7 @@
       "public_issues": 0,
       "public_prs": 0,
       "public_reviews": 1,
-      "published_private": null,
+      "published_private": 1,
       "year": 2027
     },
     "merged": {
